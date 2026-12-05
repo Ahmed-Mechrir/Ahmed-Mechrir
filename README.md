@@ -20,9 +20,7 @@
 
 <br/><br/>
 
-<a href="https://ahmedmechrir.me">
-  <img src="assets/experience.svg" width="100%" alt="I build my skills, not my resume. Caisse Manager, Paramatrix Technologies, MEKS Digital, Orbit Center 4 Knowledge, Intellcap." />
-</a>
+<img src="assets/stack.svg" width="100%" alt="Skills and stack. Front-end: Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML and CSS. Back-end: Laravel, PHP, REST APIs, C# / .NET, Python, C++. Mobile: Flutter, Dart, Riverpod. Quality: SonarQube, PHPUnit, Git." />
 
 <br/><br/>
 

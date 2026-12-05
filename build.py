@@ -213,44 +213,54 @@ def pillars():
         "Collaborator: I believe the best ideas grow when people share what they know.")
 
 
-# ---------------------------------------------------------------- experience
-def experience():
-    rows = [
-        ("2024 — 2026", "Caisse Manager", "Chief Operating Officer (COO)"),
-        ("2024", "Paramatrix Technologies", "Consulting & Development in UX/UI Design"),
-        ("2022 — 2024", "MEKS Digital", "Full Stack Developer"),
-        ("2022 — 2023", "Orbit Center 4 Knowledge", "Social Media Manager, Web Developer"),
-        ("2022", "Intellcap", "Full Stack Developer, Web Designer"),
-    ]
-    top, step = 206, 58
-    W, H = 900, top + step * len(rows) + 14
-    line_len = step * (len(rows) - 1) + 10
+# ---------------------------------------------------------------- stack
+# Taken from the repositories on github.com/Ahmed-Mechrir (WasteLoop's README,
+# repo languages). Edit freely: the card resizes to the longest column.
+STACK = [
+    ("FRONT-END", ["Next.js", "React", "TypeScript", "JavaScript", "Tailwind CSS", "HTML & CSS"]),
+    ("BACK-END", ["Laravel", "PHP", "REST APIs", "C# / .NET", "Python", "C++"]),
+    ("MOBILE", ["Flutter", "Dart", "Riverpod"]),
+    ("QUALITY", ["SonarQube", "PHPUnit", "Git"]),
+]
+
+
+def stack():
+    top, step, cw, gap = 196, 44, 190, 16
+    rows = max(len(items) for _, items in STACK)
+    W, H = 900, top + rows * step + 24
     body = [f'<rect class="ground" width="{W}" height="{H}" rx="14"/>',
             f'<rect width="{W-1}" height="{H-1}" x=".5" y=".5" rx="14" fill="none" stroke="#1C1C1C"/>',
-            '<text class="t ink rise" x="40" y="86" font-size="44" font-weight="900">I build my <tspan class="signal">skills</tspan>,</text>',
-            '<text class="t ink rise d1" x="40" y="136" font-size="44" font-weight="900">not my resume.</text>',
-            f'<line x1="47" y1="{top - 8}" x2="47" y2="{top - 8 + line_len}" stroke="#282828" stroke-width="2"/>',
-            f'<line class="draw" x1="47" y1="{top - 8}" x2="47" y2="{top - 8 + line_len}" stroke="#0F33FF" stroke-width="2" stroke-dasharray="{line_len}" stroke-dashoffset="0"/>']
-    for i, (period, org, role) in enumerate(rows):
-        y = top + i * step
-        body.append(f'''
-<g class="row" style="animation-delay:{.55 + i * .12:.2f}s">
-  <rect class="signal" x="43" y="{y - 12}" width="8" height="8"/>
-  <text class="t signal" x="72" y="{y - 3}" font-size="11" font-weight="700" letter-spacing="1.2">{escape(period)}</text>
-  <text class="t ink" x="232" y="{y - 2}" font-size="17" font-weight="800">{escape(org)}</text>
-  <text class="t muted" x="232" y="{y + 18}" font-size="13" font-weight="500">{escape(role)}</text>
+            '<text class="t ink rise" x="40" y="86" font-size="44" font-weight="900">Skills <tspan class="signal">&amp;</tspan> stack.</text>',
+            '<text class="t muted rise d1" x="40" y="122" font-size="14" font-weight="500">What I reach for to take an idea from a sketch to production.</text>']
+    k = 0
+    total = sum(len(i) for _, i in STACK)
+    cycle = total * 0.45
+    for c, (group, items) in enumerate(STACK):
+        x = 40 + c * (cw + gap + 4)
+        body.append(f'<g class="pop" style="animation-delay:{.35 + c * .08:.2f}s">'
+                    f'<text class="t signal" x="{x}" y="{top - 20}" font-size="11" font-weight="700" letter-spacing="1.4">{group}</text>'
+                    f'<rect x="{x}" y="{top - 10}" width="{cw}" height="1" fill="#282828"/></g>')
+        for r, name in enumerate(items):
+            y = top + r * step
+            body.append(f'''
+<g class="pop" style="animation-delay:{.45 + c * .08 + r * .06:.2f}s">
+  <rect class="chip" style="animation-delay:{1.6 + k * .45:.2f}s" x="{x + .5}" y="{y + .5}" width="{cw - 1}" height="33" rx="5"/>
+  <rect class="signal sq" style="animation-delay:{1.6 + k * .45:.2f}s" x="{x + 14}" y="{y + 13}" width="8" height="8"/>
+  <text class="t ink" x="{x + 32}" y="{y + 22}" font-size="13" font-weight="700">{escape(name)}</text>
 </g>''')
-    body.append(f'<g class="row" style="animation-delay:1.3s"><text class="t muted" x="{W - 40 - 36}" y="{H - 34}" font-size="11" font-weight="700" letter-spacing="1.4" text-anchor="end">FULL STORY ON AHMEDMECHRIR.ME</text>{arrow(W - 40 - 24, H - 43, 1.0, "signal")}</g>')
+            k += 1
     css = f"""
   .rise{{animation:rise .9s var(--ease) .1s both}} .d1{{animation-delay:.22s}}
   @keyframes rise{{from{{opacity:0;transform:translateY(22px)}}to{{opacity:1;transform:none}}}}
-  .row{{animation:row .8s var(--ease) both}}
-  @keyframes row{{from{{opacity:0;transform:translateX(-16px)}}to{{opacity:1;transform:none}}}}
-  .draw{{animation:draw 1.6s var(--ease) .45s both}}
-  @keyframes draw{{from{{stroke-dashoffset:{line_len}}}to{{stroke-dashoffset:0}}}}
+  .pop{{animation:pop .7s var(--ease) both}}
+  @keyframes pop{{from{{opacity:0;transform:translateY(12px)}}to{{opacity:1;transform:none}}}}
+  .chip{{fill:#111111;stroke:#2A2A2A;animation:lit {cycle:.2f}s ease-in-out infinite}}
+  @keyframes lit{{0%,12%{{stroke:#0F33FF;fill:#0F1433}}22%,100%{{stroke:#2A2A2A;fill:#111111}}}}
+  .sq{{transform-box:fill-box;transform-origin:center;animation:turn {cycle:.2f}s var(--ease) infinite}}
+  @keyframes turn{{0%{{transform:rotate(0)}}12%,100%{{transform:rotate(90deg)}}}}
 """
-    svg("experience.svg", W, H, "\n".join(body), css, [500, 700, 800, 900],
-        "I build my skills, not my resume. " + "; ".join(f"{p}: {o}, {r}" for p, o, r in rows))
+    svg("stack.svg", W, H, "\n".join(body), css, [500, 700, 900],
+        "Skills and stack. " + "; ".join(f"{g.title()}: {', '.join(i)}" for g, i in STACK))
 
 
 # ---------------------------------------------------------------- talk
@@ -306,7 +316,7 @@ if __name__ == "__main__":
     photo = sys.argv[1] if len(sys.argv) > 1 else None
     hero(photo)
     pillars()
-    experience()
+    stack()
     talk()
     for b in BUTTONS:
         button(b)
