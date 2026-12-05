@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="38" viewBox="0 0 128 38" role="img" aria-labelledby="title">
+<title id="title">Facebook</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAASMAA8AAAAACJgAAAQxAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgXQcLgZgP1NUQVREAFQRCAqESINjCxQAATYCJAMkBCAFhEIHIBsaB8gEAv7drHkhaGBVc14VY1ugtE5ZNzgzh3NHTu3XPAdrs4JXaHSv9PiiB56ew8wTfWl5aeuuoW4tLeS6Q3YNgVrQxUczArAiSRKCB6P/FbCQQhFyRVVDB+tGd3qmkMHlcUwapuzeGR9yd/a/UTfp8Mxgiin3dRkzJiQysCCQIAdr2HETu1rJgfiX9s1CoG+fYlKWmMZowUCIh79jHdd+Z3Uev9J+Dhs/0r5CYJimpEPGAAWN6MogbDp0GtrJ7Tr1cI0JJKBTroEVQMUVAgeWSm2kS6Ug+iHJJ/UA9eEpYog0Ub6pseuRtBJO351/orOhVOV6VJp1r2p6NCB3ipdUxGWHL62TghTUbYI4BYQVvuz0+HbXuHeFd7q99imxEcEKZEB+sYk6hYuI1VMAg0A3nGQhQ5QpuW1y2ttkVMqpop5mQEWVUipzd2g/as9qz2gB7fHJOKtRIDSNxTGYK4RlvLCECLcKzp+6OOWFSRsEFXTCdciySV627FSTbCA/Iq9Yoeht8hab3mqZVNyWIWW8q9vWqeht/jAHQiFLsj9sXmXpUvxRcTBisQgke0f29i/bfZFIRByMRqOKP9za8XTE4gu9G+JA+L2w4o8Wd74bUvSLsUo2nMKG7JW7hD92d7mUsY4xvSLb+rodE1Dz6EKhLvEDcfv98f4zMcF/gndW9qf0Y84OXJ8TuFNzl+A2XxK3azx+F+3BriNHRtuyM1sG4wtjyhxxOe2FfeeM+V7d+VRxSUxiQklc8Wvb7sn/MS72x/wbuEFp9WU47DmHm5tzDjvtJzPa+i8s2uAazumOyUht3RxQW9PS1NZA6+bUjO6YXNfwhguLaQ8uPTT3+N5DJ07b17qP9uDSQ7N5yv+HWg7xzXWmJ5tGHk6s6B2WVgVvCBb9meL21N/ErUr72ZlOe87hpqacwy67P7Ot3ZfptOceam7KPeIc8WW2nUxu2hxQW3HqrubNyTl9qtpGf0z0M3rODJmLd/UMLy74zaTofkR5Pv2du8N7v8m6aPr/lv83Gs6VEz8k5gHSj3rIcOv/Lf+eazh3wLT1XbNUT4z0v/aH9B/tUoizpOtol/bLsm/bdQ2cJdaz8Nm8LKYH8wOkP9eAlUuftCg/wdD9/JuSn4TzR2yWMPGlWUca95plNnG+Wc86tpkNbKLHtIgsThXFMs5VeGv1dC1iI1YsWNgkPAdtzDKNnRlq8Qr2U7gZpRtHwcU4XrfXyxwL5JEs9M4yh4MZnDQ0g5eZLN2/gIMkZvHgorGF1AWPUGvHSyJlpDDFGF01uICboVEllyRS7IVDtOoUy/nk00kDpeQvwoYLGaAcRmQnHpjPq6SRQiqpqHQwjoMusRmpBQ8tTOBgNI+lbD0nEriwQPbHnBm6cLc2bmULSYyeuZRMHSVPDxwnL3SKR9tJXg5if4qEfJJ2NWlYAAAA) format('woff2');}
+
+  :root, svg { --ground:#0C0C0C; --ink:#FFFFFF; --signal:#0F33FF; --dim:#282828;
+    --line:#1C1C1C; --muted:#A3A3A3; --font:'Montserrat',Arial,Helvetica,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1); }
+  .ground{fill:var(--ground)} .ink{fill:var(--ink)} .signal{fill:var(--signal)}
+  .muted{fill:var(--muted)} .t{font-family:var(--font)}
+
+
+  .dot{transform-box:fill-box;transform-origin:center;animation:spin 6s var(--ease) infinite}
+  @keyframes spin{0%,70%{transform:rotate(0)}85%,100%{transform:rotate(90deg)}}
+
+
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+
+</style>
+
+<rect class="ground" x=".5" y=".5" width="127" height="37" rx="5" stroke="#2E2E2E"/>
+<rect class="signal dot" x="16" y="15" width="8" height="8"/>
+<text class="t ink" x="34" y="23.5" font-size="11" font-weight="700" letter-spacing="1.4">FACEBOOK</text>
+
+</svg>

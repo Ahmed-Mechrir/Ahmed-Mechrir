@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="38" viewBox="0 0 128 38" role="img" aria-labelledby="title">
+<title id="title">Telegram</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARoAA8AAAAACHwAAAQNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgigcLgZgP1NUQVREAGQRCAqDaIJ/CxQAATYCJAMkBCAFhEIHIBv6BsgEAnzvv5+k6UFzja7Iw133kl09kn0ivxbOX/utCp4ZEp0NJfD+og/zxZuoh0okJIuQTK/eXInlBvUMCip1Cg3HuZUigAwEn0SwGHZ/Ag7TSaPmL1weZ2Dtrp428KCxp76VsjbP72AgqrnmvwGzIm4G2Vrf00EBMmf9WoAOC2FaMpkQr4/wmFMuH0gRHQRCtCEKEwj5URQqpKATJqfbi89WwtgYG5i9FJvvykvMbpR5nFdBieMxe9duwrdYFFEe8pBGa1pTiMJih+EMx9ojYQkW7I6hgNPuChfH5BUyoFQhz5Fp4zJ/jdjMWDGPvo6bkGY2/Y9N30gsn+NyEy5x601jgyaVEK+5iCs31VcmA4wupXRHGRS4vP6xHY1N/gzzmn2vTVSiQAFqTQ5R1a9J2AxRPAQ9JbS6Awn4MsVqlkNO2XGXOSxgEStYS3xVmpxo+Rvzp3nRPGcC85R5zDx69n1GsUAYQ3aIUczy4J7wTzI9TmRSlFAT1sXR4lMqgv77fVUoJ1PpiLYzVU2mneG06mZns25KpjIT2s4mQ2bSIDLxzvn888/FyV988YU+97M18ec/d8759MNPOemzjz7T534xK/Hup6mkpbWtVSba1vVOo97krNdpZ72W2s489zNO+vRTx0nJzKRO1CT1uV+Ikz93nJS2HZGNowYHh4J7FmwYvYHopGdvmvzsPaZ5Ns3Ry4ce0zTsGGJB7ildTx1/yln9TlhzArfp2DnjG7zJp65aNfnURu/c8fFNl80Y2rgltW7ghHGx6nfcNWPHuGveXVs9dvT6qts2+OdcMeKD9KUF4cuIBbdM3nIaseCMIf8t6v/f6eLZq/i44q+zlvx/Vt9PiAXDLrn5jB0rl3SdOW3zZ4sWOuUPHLn/oSNv7Vu07N1lS2ZPmbpk1rJ3Fy3n18k/nlZz2o+TAWA0R34vCufeOerwluzpeyLa+hMk+HYv9/lvfpl4afvR1UcrQxeoEYgny3WgF7AldMfR1YcvCF0Ae43fROUyBsujZp+8kZhlMUhuJGY9S0z+IFa0oEQ5E2/mk02a6AUxqXeS4YrjNqjrEXyIwzFcX9OfkEgi/EgsxvIAUVRxEbEpYzsJUUVamcVE+hrENKYiOFM8XJmoJAMHYtV74u9r6aQdjw6W4OPRRjO1pKinmUaa8O16ny56mcooTt+J4/V00MAFO/CJIXe+l3pG0kkPjayoAVXfw+V7+IxgLkq2UUeyhPXSTFDsMoWRjDaHdpG6PSSHmUaC5cxh2iQafygBzltHeBc962x0GctoxjDmvbQTmqjHpca3mh6cbKGe2jSbw7Z9gpXre9HiwXvGGmmuLd5GDSOp3XPfKJZi2D2s33l9gl/uMWo6HPKmUokrzXWM/TYAAAAA) format('woff2');}
+
+  :root, svg { --ground:#0C0C0C; --ink:#FFFFFF; --signal:#0F33FF; --dim:#282828;
+    --line:#1C1C1C; --muted:#A3A3A3; --font:'Montserrat',Arial,Helvetica,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1); }
+  .ground{fill:var(--ground)} .ink{fill:var(--ink)} .signal{fill:var(--signal)}
+  .muted{fill:var(--muted)} .t{font-family:var(--font)}
+
+
+  .dot{transform-box:fill-box;transform-origin:center;animation:spin 6s var(--ease) infinite}
+  @keyframes spin{0%,70%{transform:rotate(0)}85%,100%{transform:rotate(90deg)}}
+
+
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+
+</style>
+
+<rect class="ground" x=".5" y=".5" width="127" height="37" rx="5" stroke="#2E2E2E"/>
+<rect class="signal dot" x="16" y="15" width="8" height="8"/>
+<text class="t ink" x="34" y="23.5" font-size="11" font-weight="700" letter-spacing="1.4">TELEGRAM</text>
+
+</svg>

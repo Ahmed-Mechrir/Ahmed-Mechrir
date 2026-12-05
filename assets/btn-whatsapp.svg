@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="38" viewBox="0 0 128 38" role="img" aria-labelledby="title">
+<title id="title">WhatsApp</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAREAA8AAAAACAQAAAPrAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgVgcLgZgP1NUQVREAFwRCAqDTIJ5CxIAATYCJAMgBCAFhEIHIBuYBsgEgsxZtRQ55VjD4CWmZJaG0UtER8jOIb4Q9cd+rm5et7brYmm9ffF3b25NVIBQvXtWa4QKkVIiJrBr6EFc0AJbEUAM46hEDCB4+A449GU0auLkmQvJKlvTWk+GqtaKOkN9idfoQ/3P9RsNdRWtjdgXeueoCGEj8hKwR1AAj3mUEiTIOmh+OpfSzcfmg5cT5gPzy8ew+R2LfIzDPvPP65XmbfO++T65yIl5rFoEUEYQRmkp0pOeTLMyA1LMSClD3hB9s5In5SNYI3KvLABmnK4WhfQXE1hPXEaasXRcp58smjnO5TIukcALxqIhtUg86yJOZXA0Sz6icZdA0qhcIRhSDrKOuVVV1V4MX6zxSupFLoIUFBSXIk9R7OKI9CAATxDwTiHUSa+YCnHBvhzEZRxTmctCIpa4R8WCF8235gnzkLnb3Glul7l1s0AYQ/wF7E+YUFPkm/BeCFUC5JLJeZL/AaVspZSK073tBG3FqtJYK8ap0zVOoa4OR2IXxVtaxVlaLRGxaCt2n++z+Z13HCciRVjve1dsiTpOpGRvdHTkQV/ve/l2seWxaDQajYot776r9/nTFr4Udfa+cAubH/V93/fZ/M472nJEPI7ShXq5U6R3umVO4U90feSfR26atLTvUkJDHr489OGbTM1YakInuq+t7rGWAY9c9chW+lTn7QnvYcEjfQp3jZzWMmc2fbprZKE/Zarz55SZr8yYNmbYcPrjGa9MmclQvfBMzy8Hr3l9bdcxfa+6My3njikp4aRw9pQePacMHTm2dOvwsvGb8uL6rdUlWX363Hs0PfuOKcnh5HDm118bMmJcydYRfDX0s+2l2z8byj9fPXzDc3ULX687+XzdvJfrzn318G135Pe+N1/9/F8YstCzO0vuvFgUP/I3Wwe+e5v76Hdu0Te/HHys4f+5/+cGD6peFZ+tHkyVGwle9//cfw8GD3qYXX9lyxl0lf+bPwJdWSA/mry9kRxZi1L7SBPZ1et6Nh7xFBCqFKg6DOlkZfOqkCTv4N8bVVnxOzZJbD4zBejPbSZFHodNFlmsNAXJo8AYx2DaSyIaTOMd6cG1iVxicFjMG34F82migRIamYY3dK6nhjIiVBSrqMbb9Xs008Zw+gz7m2imgkYqNdmIB1Mvb7dRQW+aaKWKWT+ohdg6rC/BoxfjpVhPOeEP8TZqgGaXYfSm72apF607g9zNCBYxk3GMiIQ7LQVggo30Glptfu3Sn770ox8uC6mmQldITHQurVqspYKyx/g4VuQTZVxsk7275lm8ipqfzSsopTdleR7tw3Slcg8qcl5cNNq/hD7RQbfuipycZs7TnzUA) format('woff2');}
+
+  :root, svg { --ground:#0C0C0C; --ink:#FFFFFF; --signal:#0F33FF; --dim:#282828;
+    --line:#1C1C1C; --muted:#A3A3A3; --font:'Montserrat',Arial,Helvetica,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1); }
+  .ground{fill:var(--ground)} .ink{fill:var(--ink)} .signal{fill:var(--signal)}
+  .muted{fill:var(--muted)} .t{font-family:var(--font)}
+
+
+  .dot{transform-box:fill-box;transform-origin:center;animation:spin 6s var(--ease) infinite}
+  @keyframes spin{0%,70%{transform:rotate(0)}85%,100%{transform:rotate(90deg)}}
+
+
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+
+</style>
+
+<rect class="ground" x=".5" y=".5" width="127" height="37" rx="5" stroke="#2E2E2E"/>
+<rect class="signal dot" x="16" y="15" width="8" height="8"/>
+<text class="t ink" x="34" y="23.5" font-size="11" font-weight="700" letter-spacing="1.4">WHATSAPP</text>
+
+</svg>

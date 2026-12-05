@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="38" viewBox="0 0 128 38" role="img" aria-labelledby="title">
+<title id="title">Dribbble</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPwAA8AAAAAB8gAAAOXAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgUYcLgZgP1NUQVREAFwRCAqDIIJUCxIAATYCJAMgBCAFhEIHIBthBsgEHui9qlfVlVbWyHoEZ6WeHjGTlXCAc3dfsD5+4Pj/3KuabM4J4NZQmHP/3y9765gLtICb56QWtELazdwmbpmXXmbA4wvtCGAYSkIiRPKGP4EgOSxFlZTVLGR+eJPVw3zTbrV2M6UnZPcxHzWc/2/AvshHQXa3Wn2M47wjfi3ALou0IonAK0t+mUa1GydQgkVIM5UBEj5Kc6DUXKZM5YlcQi5ijweeUWgUmGKIwaOeRONIl8dJAslMbifPSwetIA/Lpay7Or5arCZJFONM3US6BczdUissqik0VHuDJs+rrjaiFomXDMSFV05MkY5KBkksvSkYFyrmFje0d9g7fLXTDvWI6QjGoYgPiRnzeoSfQkxcgsWQPNMBQWxQVNCIZV/2YlBEKZXU0EQTyrqSN91f3BfdF9zn3Gfcx89kjusUCNdl5LmAA97ScLliA5cBHkWAT56AwvMHSo0Zo+t+pbzDla5rw1XzcG2Yrg0/8hE7P/wwGH/ko+Sx4GL9yCdi18fBoGAU7yjeZvpZER0QXeK3ujaSYXI4bWI4uqYrHym/lFNwiRy+WF/U/I8tiXD+ce4tXZGwAtNZvHdvuCk9tWFVdG5EUWtUhpm7/FjL4Vc3PZ9fEBEbUxCV/9r6B7J/jYr8NfsWTCfPemBx6Ep3V+jqA4utK3vPlrWlZISKijPWtqWUncV0Ru8eeHrb7oNztjdux3RudTCdWzPW7MV0ok/fsn9DXeXAgezVH5WXBac++N8DD//32h/l1W9WVxZkZlXmV79ZXoMU/Y+zIvDsV7d0VK0ZmfObX/f82lj88nfuj1/8Ie1M7/8N/0/3HlexN9grT569TWPeO/9v+Pe49/iEeee3fllNhPwP05OFKW9gigpMuVJVfBMRU2/O9fzYjGQpgfP2qDdfPn+PAirAZR7m3xz30PMra5H4+dbiIYkHLYoZnLRoTGG9xcsMlppHkMZsWWzjmcDuTVyuQ0xnGEFWmiF9BU3000uIPiqxJcceOgmzhNZSOx3Y/qDNAENkES8N9jNAK3208Zk+bDBqbw/RShz9WLRT2wNTsqTGEDaxFHGlHlpY3JIaohPQapBJHAnuyil6Yw5yN9ksooZCsjfh45UAKqYjtwmLzq8NkkggkUQMFtJBK78GMYkGLL7URSvhcqqQdTiBcmmIOx6BWaqdzt7WdTQTRxjzRDxVPNCjVuSlRfLJIeK3o8gvkUs9zb1KEg4A) format('woff2');}
+
+  :root, svg { --ground:#0C0C0C; --ink:#FFFFFF; --signal:#0F33FF; --dim:#282828;
+    --line:#1C1C1C; --muted:#A3A3A3; --font:'Montserrat',Arial,Helvetica,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1); }
+  .ground{fill:var(--ground)} .ink{fill:var(--ink)} .signal{fill:var(--signal)}
+  .muted{fill:var(--muted)} .t{font-family:var(--font)}
+
+
+  .dot{transform-box:fill-box;transform-origin:center;animation:spin 6s var(--ease) infinite}
+  @keyframes spin{0%,70%{transform:rotate(0)}85%,100%{transform:rotate(90deg)}}
+
+
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+
+</style>
+
+<rect class="ground" x=".5" y=".5" width="127" height="37" rx="5" stroke="#2E2E2E"/>
+<rect class="signal dot" x="16" y="15" width="8" height="8"/>
+<text class="t ink" x="34" y="23.5" font-size="11" font-weight="700" letter-spacing="1.4">DRIBBBLE</text>
+
+</svg>

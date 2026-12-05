@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186" height="38" viewBox="0 0 186 38" role="img" aria-labelledby="title">
+<title id="title">Stack Overflow</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAXYAA8AAAAACrwAAAWAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgzYcLgZgP1NUQVREAGwRCAqGcIUzCx4AATYCJAM4BCAFhEIHIBvYCBHVpB7INFIWzt/P/8r779xO90N38jmgVpCSEbhN9gPXXisQwcC+BtRpE1R0VHALaGvrkLyP+BF/Yf/X1LZsScj2P1/vemkO00xiBqgASdgJObYEIGcUqwlrt5lbZWIKZGK9IPZ4QmMQABtajgDJZMdnATSaYyBk+47d+6PamEWzp5IDJsweNwWlpo6aOx3VIC83/hswmsqOgJgybvZ0FGEZOb8WwHkhrxJogpRqZ1TK648ORTGYBewKAQupsxUZELIgaQptE2pUbrVwFdyl9LoVv/gJ1Ey4F2MthHo3xs9jG7Smzvmdv/MreJn8vbcBivM9vl3W/8Sv+DZ/UVL17o/4M3/hv/x3jKFotPFXSN7FV/p/ib/zPWj+wn9AHW/xI37KN/mToDapTQEFGxb6bCHBhEmSVkkoqDNJShJRySIlWoVCGtY4uGGxOqgDy1uCitwqp4hi3qJUWSJWi4N4FQtfDGTpbuk8NByNqB0m3bZCcGtUWVLfY0D3NhWwFRXgWWdZkQ5yAJ2qAFpzjXNKiYOMKwgBuAtQJHZVKVkwYeLcDa4zae6oqVQWhCIcQPmCyt02DAVUfA58ZMgaj6IBGHYqBchDqKgC2oB27Iju6IX+8MTCdrgDuoX6wj2W3/FRPsKHeT/v5d2863Hsx7OIljIjN6ecXncZdzH7s87jYCx3BDcEH1KmGP1ESJmRlTIy9eFkqkgRR5p6mUyeUY4c7ShbTzGT9HAz0fWcAaP8OI5pVZIkJoj69D8caz+8GmJldC0yQdJqwNXQqFzYwsF4cmBULmzpkgPPnWDG9h+rjHQGe+OMMtLBKD+O43n+FEVYGYahGyQ3EloVX59UlBOcydbao/VdM2C0a4ILrqO1N8qPW3r7IhNc2EmrDsfxzjQp3KX/+aZnt2HloSia+pJGacqFls5kM0lPMRPNcDNMjwhDQ/Xwt6vxIe83b8czzjIOQg7cJQZ353+2C7KFxo1rskxqsCwS0mObTjJag4LIWTPIbtvQuBEn1cwkRpShrVWIBlczxNqaPIYbomFlG2XIzExSHXFGGE+qpehyfUuXTkNIQ+0dClki/1qCW/B2UfBqYPKZmUdMElWet8xz+mGZXeK3ijDeCiOpDRsiYX12GSSjNTCQ3jiT7LULDeuxyyCZLUGBzLaM5B670G6LwPXKd4M0LFjYSjP0f0MYz2RkuaMy0Keok534lPASVjn4u3/09+Z3wu+On48Lk+Xj7HeH8AdDJHza9K199f0aQ2fLlWN51SNCNlI6UoUwMSUYHJeUFlaqW6O6uFWNCKlsYXE+oqByRMhEykQqESamhAPblWxh4x3jVVtK2ysG9My4hwK5mSK5y+Zc/H7H3bqWG34/d+J6bsjt3Nl33IMjDfNzDeBZ5h9vgo3RMVN3L0mC81VQhPapu+TZN+yl2761H83/F/xPjX+AbvZ+1Z80fHo78W/8C/4zwD8word3HnGqHwyp//5/pz6BAXURYdRG3f3OFf8Mmj8MqC8RRm2AKjUHdOqX/9/pvZCnqDzBCxNHGSQQDaFnDd9cuaKYeGa60IUAHOFPCe8D/kQVFYJ4pWiwxoGiQx1Dig/KqFD8UEd0XBz20HYo67A8HaUwXxOKGkQhTG11ZT8gFIXIB4kC+KBMScxDNlIRhfSKTGShLGxbhiKUggULpW0hipCOAmTw/AKUgaG1fSnSYY5ClCATAWfAtkuUuiTKYAY3VpGHNET2SCmyAQ01wYQ5LP0BxwQ1e0GWh40I+MMV7FWMdEAAuYtRWI0SMffXhDUsYQUraCIcWUjng9hNTjBKeEUO0pFaF1eU4wSC26VsfEPMJBPZZxuWIwXmSMU8xwK+HNCjdOTtCHViEhbrkdEXQdMn+z8Ha3g=) format('woff2');}
+
+  :root, svg { --ground:#0C0C0C; --ink:#FFFFFF; --signal:#0F33FF; --dim:#282828;
+    --line:#1C1C1C; --muted:#A3A3A3; --font:'Montserrat',Arial,Helvetica,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1); }
+  .ground{fill:var(--ground)} .ink{fill:var(--ink)} .signal{fill:var(--signal)}
+  .muted{fill:var(--muted)} .t{font-family:var(--font)}
+
+
+  .dot{transform-box:fill-box;transform-origin:center;animation:spin 6s var(--ease) infinite}
+  @keyframes spin{0%,70%{transform:rotate(0)}85%,100%{transform:rotate(90deg)}}
+
+
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+
+</style>
+
+<rect class="ground" x=".5" y=".5" width="185" height="37" rx="5" stroke="#2E2E2E"/>
+<rect class="signal dot" x="16" y="15" width="8" height="8"/>
+<text class="t ink" x="34" y="23.5" font-size="11" font-weight="700" letter-spacing="1.4">STACK OVERFLOW</text>
+
+</svg>

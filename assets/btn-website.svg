@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="119" height="38" viewBox="0 0 119 38" role="img" aria-labelledby="title">
+<title id="title">Website</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQwAA8AAAAAB/AAAAPXAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgUwcLgZgP1NUQVREAFwRCAqDRIJ2CxIAATYCJAMgBCAFhEIHIBuJBsgEHr6c5p/xyE+RwqDdUgjY2LLiIHi3yBQ4FRiuxLr/tVXBK5EuGkJiFh/MP954mxDRUElkz+JnHq20cg/YDauhBrMRQCRCQCJYdLsfAYNSmlGd3YNe0kNHry8Swpn1qQXhoh1edqKa6/6NtIWp9WX0kLJVFRHoiKQEdB4Hwdmz+HGjjRZ2fsJwO7+nvc4vJVPOL84n5RRtNCjbP0scZqkwXVjiyoFvhEQNBjhEhRTiYqdiIgJTIqdHQcUJeYXcXFpcniODnHnAXy8Oo1x0YNTdhHRa2ffYXNw32GaJ8hYB14uOVqF84jkLceWm5qbLTcBaGuwEgUSXsW/iyJnZ8AyvzoXtRZGFIBEFIlJk92sRNkGkDIF0Qld3DUoA071A9LDX3Vi000UfXgKYdGmW56rzg7PjbDnPOA87D1ItRqZAOA4xIeplGLt3uXAK8DDIohZgkecA5rdRKj5eV6pYjzW1KDURpUWaWtS573HSu+8aJee+F5wy/Oa5H4iT3zcMQTDeYLz+XVOLIVJGMS2iMDVT2ee83xx4+j3z3FceFCdvvy99RZz8wQfmue/1eV9+3zjnxfs4aes9Anp9xtQMEYOhzMPMQ43DdcEhxmH/de7mP5v3dB1cejCeTf9pp4XGa6pGDy1oym2fyq/1NB10/uQ5Lx691dKaW1TYmt/y0t77G37Mz/ux4WY8m3GnrD51/Cln7XPC2Al4Nm/ZpNb0Xl34TfXRbxyT21J6y8PJmQ/1JPrj/Rk9BYU9tY2tE6fUh9pPzI4uO8a000tKHr8kJeOhngR/gj+tp6Cwp6ahzT6lgW9rvzxt4rQva/nn22fven7B+8bCFS8sjL2ycO23zz7wUE7x4zkA/M9JMCIuTqddHXt4TONvuun6sTDx6e/c51/9pvrSpf9H/89yX6CK7rhV3g3Nfaty3/H/6L8XuC/o0Gz8VZcD5Mr/8Mgb8YhePPIEMuU8Sp1Lssi4W5vphIkhSMSNsKgfwnTFTXOoCCr8EP/GcFMtP5ISic6XEhflPCBRZHORRCOdvRI32QTF0VSz2ySmsSSTQynD5YgsIjFIzL6PPx9nhSVslukjjM0ic4QIMMUcM8wStkvDrLJBPSWccYVOTrHMNBdeJgyG3O0bTFHMCuvMMFQDqnGdS7UJU0Q7RS8yib+EbDAHyLSoo5hSs2MXvtUE2U8DPgZpo2ESnd8RgB04okezjvNxi3JKKaMMCy+zTNFdLCYwyjpNzzNFKE3a2LNPgNy4QY3P3TMyw1xt5h4mKCa054ES+mnYPZzaeaOPn2xTMh3m/VVqcZZzHeUYAA==) format('woff2');}
+
+  :root, svg { --ground:#0C0C0C; --ink:#FFFFFF; --signal:#0F33FF; --dim:#282828;
+    --line:#1C1C1C; --muted:#A3A3A3; --font:'Montserrat',Arial,Helvetica,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1); }
+  .ground{fill:var(--ground)} .ink{fill:var(--ink)} .signal{fill:var(--signal)}
+  .muted{fill:var(--muted)} .t{font-family:var(--font)}
+
+
+  .dot{transform-box:fill-box;transform-origin:center;animation:spin 6s var(--ease) infinite}
+  @keyframes spin{0%,70%{transform:rotate(0)}85%,100%{transform:rotate(90deg)}}
+
+
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+
+</style>
+
+<rect class="ground" x=".5" y=".5" width="118" height="37" rx="5" stroke="#2E2E2E"/>
+<rect class="signal dot" x="16" y="15" width="8" height="8"/>
+<text class="t ink" x="34" y="23.5" font-size="11" font-weight="700" letter-spacing="1.4">WEBSITE</text>
+
+</svg>

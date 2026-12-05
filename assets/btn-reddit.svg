@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="109" height="38" viewBox="0 0 109 38" role="img" aria-labelledby="title">
+<title id="title">Reddit</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAOcAA8AAAAABzgAAANEAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgSocLgZgP1NUQVREAFQRCAqCPIICCxAAATYCJAMcBCAFhEIHIBvnBcgEHni96v3MzyAZHJE1TkKWyOYoVporodIsGjj//36zglciXTSExP3Y4+LeRD3RCVF0ySzN80La4QG7YbVbKEUAfgSvgmBRdX8CGul0RvbsPXAkTXJnWWUEv9DKL+WXmXaFDdlc828UlOZbFXhDylaU+PAi4grg5TEV3NWXtqi4MJac77ETLadBMQsaoHrQwYBBiQulIJlkXMxGWA8f1qM0GKk4pmxXwkO2KKuVscAA/7CYTKbogdFxEMXpSvScXHTUwG6GKG0w0nXHUZvkKHHTQOzYsuImShgwkMB6gcN6Li06NqOwyJ7hG8W2WSaaI6iH2a+IFv0ahe1HNBwC6YSu7qq1ARi7nhEM+5LEoBf9GM7IFYUMeqZecT47N5xrzmXn0mBao1ggHIdQiJ4CEmSJTpHhnLGiiVFODKZBKJeTUte9Ugak7tXVgMwJqH5dDax59IiFDx9qo/U1T56IRY8fa5quhvArAQpEAF3VJYBiGrQxSmC0PiqnoZLhadqY/9VECE3Gh/+ET/eakD6BEeHO1rnR5p7SEnPvudHWnqVbexdktzW792g7tSC791ZGhGsvrroyb/HKqPnD5vOXOBxmRDhp86HlMwb3q1rRYfKjPr21puf/nbv47+6PPgMeDOjXtV37fl0GPOgzkI9t3y7NWfq27brw757QfM8G04/MnhLq+M2ru74Wxl5+5yz57ofWW8r/D/3f3L1epiBwnwN1Nqozb3Ef/z/073r3+g69xm88ygDiXe0ZoRxghOjLCOWNmC5BiqZnez0PNiHG4jsXo3x/+u27bZU+KniRvzHcFONXUqTg5a3IRSbnRZIWbBSpNGG6yE0LxgqDtCZSL6YxNiBnGg5XJprjRyOxxSv8+3AqKcekgn7YmJRRTC5jyKeYQoqw7XqbKmpoTxpHKul4PhUUcMEKbDDk3q4hn1QqsShkUA2oxOLyTWxS6E4ly8hjdIm/hmJAsUE7Ukk3h3bhGj2Qu+nAKAbSjQ6TaPyhAOyxjvAsrHU2GmSSTgYZP8CVUEQ+BhrvUCw6WUI+uWl/N6btE6yc1FCL4/fMX0hxbfE0ckgld8+9afSnYfcwf+fJKH61Sdp0poTfdJ2zl0wM) format('woff2');}
+
+  :root, svg { --ground:#0C0C0C; --ink:#FFFFFF; --signal:#0F33FF; --dim:#282828;
+    --line:#1C1C1C; --muted:#A3A3A3; --font:'Montserrat',Arial,Helvetica,sans-serif;
+    --ease:cubic-bezier(.2,.7,.2,1); }
+  .ground{fill:var(--ground)} .ink{fill:var(--ink)} .signal{fill:var(--signal)}
+  .muted{fill:var(--muted)} .t{font-family:var(--font)}
+
+
+  .dot{transform-box:fill-box;transform-origin:center;animation:spin 6s var(--ease) infinite}
+  @keyframes spin{0%,70%{transform:rotate(0)}85%,100%{transform:rotate(90deg)}}
+
+
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+
+</style>
+
+<rect class="ground" x=".5" y=".5" width="108" height="37" rx="5" stroke="#2E2E2E"/>
+<rect class="signal dot" x="16" y="15" width="8" height="8"/>
+<text class="t ink" x="34" y="23.5" font-size="11" font-weight="700" letter-spacing="1.4">REDDIT</text>
+
+</svg>
