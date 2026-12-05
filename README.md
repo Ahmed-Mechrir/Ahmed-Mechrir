@@ -13,28 +13,27 @@
 <a href="https://www.instagram.com/ahmedmechrir"><img src="assets/btn-instagram.svg" height="38" alt="Instagram" /></a>
 <a href="https://www.facebook.com/Ahmed.Mechrir"><img src="assets/btn-facebook.svg" height="38" alt="Facebook" /></a>
 <a href="https://www.reddit.com/user/AhmedMechrir/"><img src="assets/btn-reddit.svg" height="38" alt="Reddit" /></a>
+<a href="mailto:contact@ahmedmechrir.me"><img src="assets/btn-email.svg" height="38" alt="Email" /></a>
+<a href="https://wa.link/pxha04"><img src="assets/btn-whatsapp.svg" height="38" alt="WhatsApp" /></a>
+<a href="https://msng.link/o/?ahmedmechrir=tg"><img src="assets/btn-telegram.svg" height="38" alt="Telegram" /></a>
+<a href="https://ahmedmechrir.me"><img src="assets/btn-website.svg" height="38" alt="Website" /></a>
 
-<br/><br/>
+<br/>
 
 <img src="assets/pillars.svg" width="100%" alt="Coder: I write code that's clean, efficient and built to last. Designer: I design interfaces that feel natural and look intentional. Collaborator: I believe the best ideas grow when people share what they know." />
 
-<br/><br/>
+<br/>
 
 <img src="assets/stack.svg" width="100%" alt="Skills and stack. Front-end: Next.js, React, TypeScript, JavaScript, Tailwind CSS, HTML and CSS. Back-end: Laravel, PHP, REST APIs, C# / .NET, Python, C++. Mobile: Flutter, Dart, Riverpod. Quality: SonarQube, PHPUnit, Git." />
 
-<br/><br/>
+<br/>
 
 <img width="100%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Ahmed-Mechrir&theme=dark&hide_border=true&border_radius=14&background=0C0C0C&ring=0F33FF&fire=0F33FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=0F33FF&sideLabels=A3A3A3&dates=A3A3A3&stroke=282828" />
 
-<br/><br/>
+<br/>
 
 <a href="mailto:contact@ahmedmechrir.me">
   <img src="assets/talk.svg" width="100%" alt="Let's talk. contact@ahmedmechrir.me, +212 694 121 593" />
 </a>
 
 <br/>
-
-<a href="mailto:contact@ahmedmechrir.me"><img src="assets/btn-email.svg" height="38" alt="Email" /></a>
-<a href="https://wa.link/pxha04"><img src="assets/btn-whatsapp.svg" height="38" alt="WhatsApp" /></a>
-<a href="https://msng.link/o/?ahmedmechrir=tg"><img src="assets/btn-telegram.svg" height="38" alt="Telegram" /></a>
-<a href="https://ahmedmechrir.me"><img src="assets/btn-website.svg" height="38" alt="Website" /></a>
